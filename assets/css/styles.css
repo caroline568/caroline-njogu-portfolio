@@ -728,6 +728,13 @@ body {
 .site-header { background: rgba(10, 11, 12, .78); backdrop-filter: blur(18px); border-bottom-color: var(--line); }
 .brand { color: var(--bone); }
 .brand::before { background: var(--forest); }
+.cinematic-nav { display: flex; align-items: center; gap: clamp(.75rem, 2vw, 1.8rem); }
+.cinematic-nav a {
+  color: var(--ink-soft); text-decoration: none; text-transform: uppercase;
+  font-family: var(--font-display); font-size: .68rem; font-weight: 650;
+  letter-spacing: .12em; transition: color .2s ease;
+}
+.cinematic-nav a:hover, .cinematic-nav a:focus-visible { color: var(--bone); }
 .site-footer { border-top-color: var(--line); color: var(--muted); }
 
 .cinema-intro {
@@ -791,6 +798,11 @@ body {
 }
 .portrait-frame img { position: absolute; width: 68%; height: 82%; left: 16%; bottom: 0; object-fit: cover; object-position: 50% 18%; z-index: 1; filter: grayscale(.15) contrast(1.04); }
 .hero-canvas { position: absolute; inset: 0; width: 100%; height: 100%; z-index: 0; }
+.portrait-frame.webgl-fallback { background:
+  radial-gradient(circle at 50% 38%, rgba(221,232,237,.16), transparent 18%),
+  repeating-radial-gradient(circle at 50% 50%, transparent 0 38px, rgba(221,232,237,.10) 39px 40px),
+  radial-gradient(circle at 50% 40%, #34383B 0, #151719 38%, #090A0B 72%);
+}
 .portrait-index { position: absolute; right: 1rem; bottom: 1rem; z-index: 3; font-family: var(--font-display); font-size: .68rem; letter-spacing: .15em; color: var(--muted); }
 .portrait-note { color: var(--muted); font-family: var(--font-display); }
 .portrait-note strong { color: var(--ink); text-transform: uppercase; letter-spacing: .06em; font-size: .78rem; }
@@ -821,6 +833,42 @@ body {
 .exhibition-side p { color: var(--ink-soft); }
 .exhibition-arrow { position: absolute; top: 1.5rem; right: 1.5rem; font-size: 1.4rem; color: var(--forest); }
 
+.scroll-cue {
+  display: inline-flex; align-items: center; gap: .75rem; margin-top: 2.25rem;
+  color: var(--muted); text-decoration: none; text-transform: uppercase;
+  font-family: var(--font-display); font-size: .68rem; letter-spacing: .18em;
+}
+.scroll-cue i { width: 3.5rem; height: 1px; background: var(--line-strong); position: relative; }
+.scroll-cue i::after { content: ""; position: absolute; right: 0; top: -2px; width: 5px; height: 5px; border-right: 1px solid var(--forest); border-bottom: 1px solid var(--forest); transform: rotate(-45deg); }
+
+.technology-section,
+.journey-section,
+.contact-transmission {
+  padding-block: clamp(5rem, 10vw, 8rem);
+  border-top: 1px solid var(--line);
+}
+.technology-grid { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); border: 1px solid var(--line); }
+.technology-panel { min-height: 18rem; padding: 1.5rem; display: flex; flex-direction: column; justify-content: space-between; border-right: 1px solid var(--line); background: rgba(255,255,255,.015); transition: background .35s ease, transform .35s ease; }
+.technology-panel:last-child { border-right: 0; }
+.technology-panel:hover { background: #171A1C; transform: translateY(-6px); }
+.technology-panel span { color: var(--forest); font-family: var(--font-display); font-size: .68rem; letter-spacing: .14em; }
+.technology-panel h3 { font-size: clamp(1.6rem, 2.5vw, 2.4rem); }
+.technology-panel p { color: var(--ink-soft); font-family: var(--font-display); line-height: 1.55; font-size: .9rem; }
+
+.journey-list { border-top: 1px solid var(--line); }
+.journey-row { display: grid; grid-template-columns: 15rem minmax(0, 1fr); gap: 2rem; padding: 2rem 0; border-bottom: 1px solid var(--line); }
+.journey-row time { color: var(--forest); font-family: var(--font-display); text-transform: uppercase; letter-spacing: .08em; font-size: .78rem; }
+.journey-row h3 { font-size: clamp(1.7rem, 3vw, 2.8rem); }
+.journey-row h3 small { color: var(--muted); font-size: .5em; }
+.journey-org { color: var(--forest); font-family: var(--font-display); margin: .5rem 0 1rem; }
+.journey-row p:last-child { max-width: 58ch; color: var(--ink-soft); }
+
+.contact-transmission { min-height: 70vh; display: flex; flex-direction: column; justify-content: center; }
+.contact-transmission h2 { max-width: 16ch; font-size: clamp(3.2rem, 8vw, 7.5rem); line-height: .92; letter-spacing: -.055em; }
+.contact-transmission h2 em { color: var(--forest); font-family: "Newsreader", Georgia, serif; font-weight: 400; }
+.contact-transmission > p { max-width: 42rem; margin-top: 2rem; color: var(--ink-soft); }
+.contact-actions { display: flex; flex-wrap: wrap; gap: 1rem; margin-top: 1.5rem; }
+
 .quick-nav { opacity: .72; bottom: 1.25rem; }
 .quick-nav-item { background: rgba(19,21,22,.92); border-color: var(--line); color: var(--ink-soft); backdrop-filter: blur(12px); }
 .quick-nav-item[aria-current="page"] { background: var(--bone); color: #0A0B0C; border-color: var(--bone); }
@@ -838,6 +886,7 @@ body {
 [data-reveal].is-visible { opacity: 1; transform: none; }
 
 @media (max-width: 880px) {
+  .cinematic-nav { display: none; }
   .hero { min-height: auto; grid-template-columns: 1fr; }
   .portrait { width: min(82%, 25rem); justify-self: end; margin-top: 1.5rem; }
   .project-exhibition { grid-template-columns: 1fr; }
@@ -847,6 +896,19 @@ body {
   .exhibition-side { min-height: 20rem; border-left: 0; border-top: 1px solid var(--line); }
   .manifesto-flow { grid-template-columns: 1fr; gap: .5rem; }
   .manifesto-flow i { width: 1px; height: 1.5rem; margin-left: .5rem; }
+  .technology-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .technology-panel:nth-child(2) { border-right: 0; }
+  .technology-panel:nth-child(-n+2) { border-bottom: 1px solid var(--line); }
+  .journey-row { grid-template-columns: 11rem minmax(0, 1fr); }
+}
+
+@media (max-width: 560px) {
+  .technology-grid { grid-template-columns: 1fr; }
+  .technology-panel { min-height: 13rem; border-right: 0; border-bottom: 1px solid var(--line); }
+  .technology-panel:last-child { border-bottom: 0; }
+  .journey-row { grid-template-columns: 1fr; gap: .75rem; }
+  .contact-transmission { min-height: auto; }
+  .contact-actions .btn { width: 100%; justify-content: center; }
 }
 @media (max-width: 560px) {
   .intro-content h1 { font-size: 3.5rem; }

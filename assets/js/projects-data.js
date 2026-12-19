@@ -20,6 +20,39 @@
    ========================================================================== */
 window.PROJECTS = [
   {
+    slug: "navkids-africa",
+    name: "NavKids Africa",
+    tagline: "School transportation management platform",
+    link: null,
+    role: "Full-Stack Developer · Volunteer",
+    timeline: "September 2026 – Present · Remote",
+    classification: "Full-Stack / Transportation / Web Application",
+    extra: { label: "User groups", value: "Administrators, drivers, parents and students" },
+    screenshot: "assets/img/screenshots/navkids-africa.png",
+    mission: [
+      "NavKids Africa is a school transportation management platform designed around the information and operations needed by administrators and drivers.",
+      "I contribute as a volunteer Full-Stack Developer to frontend improvements, administrative dashboard interfaces and responsive user experiences."
+    ],
+    architecture: [
+      ["Frontend contribution", "Administrative dashboard and responsive interfaces"],
+      ["Platform areas", "Fleet information, driver assignments, routes, stops and transportation records"],
+      ["Driver experience", "Route progress and trip-related interface functionality"],
+      ["Integration", "Frontend support for backend APIs"],
+      ["Workflow", "Git and GitHub collaboration with the development team"]
+    ],
+    challenges: [
+      { title: "Complex transportation workflows", body: "Transportation records, assignments and route operations need interfaces that keep related information clear and easy to navigate." },
+      { title: "Multiple user groups", body: "Administrative and driver-facing experiences have distinct needs while remaining part of the same platform." },
+      { title: "Responsive use", body: "The interface work supports practical, user-friendly experiences across common device sizes." }
+    ],
+    victory: {
+      difficulty: "School transportation operations involve many connected routes, assignments and records.",
+      action: "Contributed to dashboard refinement and responsive interface work for administrative and driver-facing platform areas.",
+      outcome: "The platform receives focused frontend improvements that support clearer navigation and more usable transportation workflows."
+    },
+    stack: ["react", "javascript", "git", "github", "vscode"]
+  },
+  {
     slug: "pesarate",
     name: "PesaRate",
     tagline: "Currency and travel-money intelligence workspace",
