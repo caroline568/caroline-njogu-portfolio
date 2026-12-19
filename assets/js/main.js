@@ -103,19 +103,26 @@
   var intro = document.getElementById("cinema-intro");
   if (intro) {
     var reduced = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
-    var seen = sessionStorage.getItem("caroline-intro-seen");
     var closeIntro = function () {
+      if (intro.classList.contains("is-leaving")) return;
       document.body.style.overflow = "";
+      intro.setAttribute("aria-hidden", "true");
       intro.classList.add("is-leaving");
-      sessionStorage.setItem("caroline-intro-seen", "1");
-      setTimeout(function () { intro.hidden = true; }, 800);
+      setTimeout(function () {
+        intro.hidden = true;
+        var main = document.getElementById("main");
+        if (main) main.focus();
+      }, 800);
     };
-    if (reduced || seen) {
+    if (reduced) {
       intro.hidden = true;
     } else {
       document.body.style.overflow = "hidden";
       intro.querySelectorAll("[data-intro-close]").forEach(function (button) {
-        button.addEventListener("click", closeIntro);
+        button.addEventListener("click", function (event) {
+          event.preventDefault();
+          closeIntro();
+        });
       });
       document.addEventListener("keydown", function escapeIntro(event) {
         if (event.key === "Escape") {

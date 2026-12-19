@@ -18,7 +18,7 @@
 <body>
   <a class="skip-link" href="#main">Skip to content</a>
   <div class="cinema-intro" id="cinema-intro" role="dialog" aria-label="Opening introduction" aria-modal="true">
-    <button class="intro-skip" type="button" data-intro-close>Skip intro</button>
+    <a class="intro-skip" href="#main" data-intro-close>Skip intro</a>
     <div class="intro-orbit" aria-hidden="true">
       <span></span><span></span><span></span>
     </div>
@@ -26,9 +26,9 @@
       <p>CAROLINE NJOGU</p>
       <h1>FULL-STACK<br>DEVELOPER</h1>
       <p>Building digital experiences at the intersection of technology, intelligence and human experience.</p>
-      <button class="intro-enter" type="button" data-intro-close>
+      <a class="intro-enter" href="#main" data-intro-close>
         <span>Enter experience</span><span aria-hidden="true">↗</span>
-      </button>
+      </a>
     </div>
   </div>
   <div class="bg-motion" aria-hidden="true">
@@ -66,7 +66,7 @@
     </div>
   </header>
 
-  <main id="main">
+  <main id="main" tabindex="-1">
     <section class="wrap hero" aria-labelledby="hero-name">
       <div class="hero-copy">
         <p class="hero-intro"><span>Independent digital maker / Nairobi</span></p>

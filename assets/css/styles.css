@@ -747,7 +747,8 @@ body {
 .intro-skip {
   position: absolute; top: 1.5rem; right: var(--gutter); z-index: 2;
   border: 1px solid var(--line); background: transparent; color: var(--ink-soft);
-  font-family: var(--font-display); padding: .65rem .9rem; cursor: pointer;
+  display: inline-flex; align-items: center; min-height: 2.75rem;
+  font-family: var(--font-display); padding: .65rem .9rem; cursor: pointer; text-decoration: none;
 }
 .intro-content {
   position: relative; z-index: 2; width: min(720px, calc(100% - 3rem)); text-align: center;
@@ -759,7 +760,7 @@ body {
 .intro-enter {
   display: inline-flex; gap: 2.5rem; align-items: center; border: 1px solid var(--line-strong);
   background: rgba(255,255,255,.03); color: var(--bone); padding: 1rem 1.1rem 1rem 1.4rem;
-  font-family: var(--font-display); text-transform: uppercase; letter-spacing: .12em; cursor: pointer;
+  font-family: var(--font-display); text-transform: uppercase; letter-spacing: .12em; cursor: pointer; text-decoration: none;
 }
 .intro-enter span:last-child { color: var(--forest); }
 .intro-orbit { position: absolute; width: min(52vw, 38rem); aspect-ratio: 1; opacity: .25; }
