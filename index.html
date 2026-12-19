@@ -17,6 +17,20 @@
 </head>
 <body>
   <a class="skip-link" href="#main">Skip to content</a>
+  <div class="cinema-intro" id="cinema-intro" role="dialog" aria-label="Opening introduction" aria-modal="true">
+    <button class="intro-skip" type="button" data-intro-close>Skip intro</button>
+    <div class="intro-orbit" aria-hidden="true">
+      <span></span><span></span><span></span>
+    </div>
+    <div class="intro-content">
+      <p>CAROLINE NJOGU</p>
+      <h1>FULL-STACK<br>DEVELOPER</h1>
+      <p>Building digital experiences at the intersection of technology, intelligence and human experience.</p>
+      <button class="intro-enter" type="button" data-intro-close>
+        <span>Enter experience</span><span aria-hidden="true">↗</span>
+      </button>
+    </div>
+  </div>
   <div class="bg-motion" aria-hidden="true">
     <!-- Light rays (aurora-like) -->
     <div class="light-rays">
@@ -48,12 +62,10 @@
   <main id="main">
     <section class="wrap hero" aria-labelledby="hero-name">
       <div class="hero-copy">
-        <p class="hero-intro"><span>
-          My Name is </span></p>
-        <h1 class="hero-name" id="hero-name"><span>
-          Caroline</span><span>Njogu .</span></h1>
-        <p class="hero-title"> A Full-Stack Developer</p>
-        <p class="hero-support">Building digital products across the front end, back end, and user experience.</p>
+        <p class="hero-intro"><span>Independent digital maker / Nairobi</span></p>
+        <h1 class="hero-name" id="hero-name"><span>Caroline</span><span>Njogu<span class="hero-dot">.</span></span></h1>
+        <p class="hero-title">Full-Stack Developer</p>
+        <p class="hero-support">I build intelligent digital products, meaningful interfaces and technology-driven experiences.</p>
         <div class="rotator">
           <span class="sr-only">Also: Front-End Developer, Back-End Developer, and UI/UX Designer.</span>
           <div class="rotator-track" aria-hidden="true">
@@ -72,7 +84,8 @@
 
         <!-- Action buttons - appear below icons -->
         <div class="hero-actions">
-          <a class="btn" href="resume/Caroline-Njogu-Resume.pdf" data-resume data-modal-resume><svg class="icon icon--sm" viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 4v11m0 0-4.5-4.5M12 15l4.5-4.5M5 20h14"/></svg>Download Resume</a>
+          <a class="btn" href="projects.html"><span>Explore my work</span><span aria-hidden="true">↗</span></a>
+          <a class="btn btn--ghost" href="resume/Caroline-Njogu-Resume.pdf" data-resume data-modal-resume><svg class="icon icon--sm" viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 4v11m0 0-4.5-4.5M12 15l4.5-4.5M5 20h14"/></svg>Download resume</a>
         </div>
 
         <!-- Fixed navigation at bottom -->
@@ -80,12 +93,38 @@
       </div>
 
       <figure class="portrait">
-        <!-- Replace assets/img/profile.webp with your own photo (square or near-square works best). -->
         <div class="portrait-frame">
+          <canvas class="hero-canvas" id="hero-canvas" aria-hidden="true"></canvas>
           <img src="assets/img/profile.webp" width="800" height="800" alt="Portrait of Caroline Njogu" onerror="this.parentElement.classList.add('is-empty')">
+          <span class="portrait-index" aria-hidden="true">01 / 05</span>
         </div>
-        <figcaption class="portrait-note">Seeking a full-stack developer role</figcaption>
+        <figcaption class="portrait-note"><strong>Open to full-stack opportunities</strong>Design-minded. Engineering-led.</figcaption>
       </figure>
+    </section>
+
+    <section class="manifesto wrap" aria-labelledby="manifesto-title" data-reveal>
+      <p class="kicker">Beyond the code</p>
+      <h2 id="manifesto-title">I don’t just build interfaces.<br><em>I build digital experiences.</em></h2>
+      <div class="manifesto-flow" aria-label="Design engineering intelligence experience">
+        <span>Design</span><i></i><span>Engineering</span><i></i><span>Intelligence</span><i></i><span>Experience</span>
+      </div>
+    </section>
+
+    <section class="selected wrap" aria-labelledby="selected-title" data-reveal>
+      <div class="section-heading">
+        <p class="kicker">Selected work / 2026</p>
+        <h2 id="selected-title">Digital exhibitions</h2>
+        <a class="text-link" href="projects.html">View all projects <span aria-hidden="true">↗</span></a>
+      </div>
+      <div class="project-exhibition">
+        <a class="exhibition-main" href="projects.html#pesarate">
+          <div class="exhibition-image"><img src="assets/img/screenshots/pesarate.png" alt="PesaRate currency and travel money workspace" loading="lazy"></div>
+          <div class="exhibition-copy"><span>01 / FinTech</span><h3>PesaRate</h3><p>Currency conversion and financial intelligence in one decision-making workspace.</p></div>
+        </a>
+        <a class="exhibition-side" href="projects.html#kavaro-agency">
+          <span>02 / Agency platform</span><h3>Kavaro<br>Agency</h3><p>React, Node.js, Flask</p><span class="exhibition-arrow" aria-hidden="true">↗</span>
+        </a>
+      </div>
     </section>
 
   </main>

@@ -16,6 +16,8 @@ My work spans full-stack web applications, APIs, financial technology, product d
 
 This repository contains the source code for my personal portfolio.
 
+The portfolio uses a cinematic visual system with a skippable introduction, canvas-based hero artwork, and motion-reduced fallbacks.
+
 ## Featured Work
 
 ### PesaRate
@@ -39,6 +41,18 @@ A website and digital platform for Kavaro Agency, covering digital product desig
 **Built with:** React · Vite · Node.js · Express · Flask · SQLAlchemy · Cloudflare
 
 [Visit Kavaro Agency](https://kavaroagency.com)
+
+---
+
+### Jalia Healthcare
+
+**Endometriosis education and personal care companion**
+
+A healthcare web application that combines a bilingual learning library with local-first symptom tracking and appointment preparation.
+
+**Built with:** React · Vite · Flask · SQLite · JavaScript
+
+[Visit Jalia Healthcare](https://jalia-health-care.vercel.app/)
 
 ---
 
