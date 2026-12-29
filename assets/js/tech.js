@@ -1,6 +1,8 @@
 /* Technology names → icon keys (icons live in icons.js).
    Anything without a brand mark uses the neutral "generic" glyph. */
 window.TECH = {
+  vue:          { name: "Vue 3",           icon: "vue" },
+  laravel:      { name: "Laravel",         icon: "laravel" },
   react:        { name: "React",           icon: "react" },
   nextjs:       { name: "Next.js",         icon: "nextjs" },
   vite:         { name: "Vite",            icon: "vite" },

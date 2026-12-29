@@ -20,39 +20,6 @@
    ========================================================================== */
 window.PROJECTS = [
   {
-    slug: "navkids-africa",
-    name: "NavKids Africa",
-    tagline: "School transportation management platform",
-    link: null,
-    role: "Full-Stack Developer · Volunteer",
-    timeline: "September 2026 – Present · Remote",
-    classification: "Full-Stack / Transportation / Web Application",
-    extra: { label: "User groups", value: "Administrators, drivers, parents and students" },
-    screenshot: "assets/img/screenshots/navkids-africa.png",
-    mission: [
-      "NavKids Africa is a school transportation management platform designed around the information and operations needed by administrators and drivers.",
-      "I contribute as a volunteer Full-Stack Developer to frontend improvements, administrative dashboard interfaces and responsive user experiences."
-    ],
-    architecture: [
-      ["Frontend contribution", "Administrative dashboard and responsive interfaces"],
-      ["Platform areas", "Fleet information, driver assignments, routes, stops and transportation records"],
-      ["Driver experience", "Route progress and trip-related interface functionality"],
-      ["Integration", "Frontend support for backend APIs"],
-      ["Workflow", "Git and GitHub collaboration with the development team"]
-    ],
-    challenges: [
-      { title: "Complex transportation workflows", body: "Transportation records, assignments and route operations need interfaces that keep related information clear and easy to navigate." },
-      { title: "Multiple user groups", body: "Administrative and driver-facing experiences have distinct needs while remaining part of the same platform." },
-      { title: "Responsive use", body: "The interface work supports practical, user-friendly experiences across common device sizes." }
-    ],
-    victory: {
-      difficulty: "School transportation operations involve many connected routes, assignments and records.",
-      action: "Contributed to dashboard refinement and responsive interface work for administrative and driver-facing platform areas.",
-      outcome: "The platform receives focused frontend improvements that support clearer navigation and more usable transportation workflows."
-    },
-    stack: ["react", "javascript", "git", "github", "vscode"]
-  },
-  {
     slug: "pesarate",
     name: "PesaRate",
     tagline: "Currency and travel-money intelligence workspace",
@@ -86,20 +53,52 @@ window.PROJECTS = [
     },
     stack: ["react", "vite", "javascript", "flask", "python", "postgresql", "jwt", "frankfurter", "vercel", "git", "github"]
   },
-
+  {
+    slug: "navkids-africa",
+    name: "NavKids Africa",
+    tagline: "School transportation management platform",
+    link: null,
+    role: "Full-Stack Developer · Volunteer",
+    timeline: "September 2026 – Present · Remote",
+    classification: "Full-Stack / Transportation / Web Application",
+    extra: { label: "User groups", value: "Administrators, drivers, parents and students" },
+    screenshot: "assets/img/screenshots/navkids-africa.png",
+    mission: [
+      "NavKids Africa is a school transportation management platform connecting school administrators, drivers, parents and students through web and mobile applications.",
+      "I contribute as a volunteer developer, currently on the Vue 3 School Admin Dashboard and its integration with Laravel APIs."
+    ],
+    architecture: [
+      ["Frontend", "School Admin Dashboard in Vue 3 and JavaScript"],
+      ["Platform areas", "Fleet information, driver assignments, routes, stops and transportation records"],
+      ["Driver experience", "Route progress and trip-related interface functionality"],
+      ["Integration", "Laravel APIs, with role-based access and school-scoped data"],
+      ["Workflow", "Git and GitHub collaboration with the development team"]
+    ],
+    challenges: [
+      { title: "Complex transportation workflows", body: "Transportation records, assignments and route operations need interfaces that keep related information clear and easy to navigate." },
+      { title: "Multiple user groups", body: "Administrative and driver-facing experiences have distinct needs while remaining part of the same platform." },
+      { title: "Responsive use", body: "The interface work supports practical, user-friendly experiences across common device sizes." }
+    ],
+    victory: {
+      difficulty: "School transportation operations involve many connected routes, assignments and records.",
+      action: "Contributed to dashboard refinement and responsive interface work for administrative and driver-facing platform areas.",
+      outcome: "The platform receives focused frontend improvements that support clearer navigation and more usable transportation workflows."
+    },
+    stack: ["vue", "javascript", "laravel", "git", "github"]
+  },
   {
     slug: "kavaro-agency",
     name: "Kavaro Agency",
     tagline: "Digital product agency platform",
     link: { url: "https://kavaroagency.com", label: "Live Project" },
     role: "Full-Stack Developer · UI/UX Design",
-    timeline: "September 2025 – Present",
+    timeline: "Self-initiated practice project",
     classification: "Full-Stack / Agency Platform / Web Application",
     extra: { label: "Design contribution", value: "UI/UX / Product Design" },
     screenshot: "assets/img/screenshots/kavaro-agency.png",
     mission: [
-      "Kavaro Agency is a digital product studio for web development, product design and AI-powered solutions. Its website has two jobs at once: present the studio's work with polish, and handle the practical side of the business, from leads to booked calls and inquiries.",
-      "It is designed for small businesses, startups and entrepreneurs looking for a product partner."
+      "A self-initiated practice project to strengthen and demonstrate full-stack development and product-design skills.",
+      "It takes the form of a digital product agency website, with an internal dashboard for managing sample leads and inquiries."
     ],
     architecture: [
       ["Frontend", "React with Vite"],
@@ -110,22 +109,20 @@ window.PROJECTS = [
     ],
     challenges: [
       { title: "Two back ends, one business", body: "The public site runs on Node.js and Express while the internal dashboard runs on Flask and SQLAlchemy: two services, each with a clear job." },
-      { title: "Polish and practicality together", body: "The site had to look like a product studio and also work like a business tool, so lead capture stayed in view through every design decision." },
-      { title: "Changing with real behavior", body: "WhatsApp integration and a navigation redesign shipped after looking at how visitors actually used the site." }
+      { title: "Polish and practicality together", body: "The site had to look like a product studio and also work like a business tool, so lead capture stayed in view through the design." }
     ],
     victory: {
-      difficulty: "Leads, booked calls and inquiries needed one place where their status could be tracked.",
-      action: "Built an internal Flask and SQLAlchemy dashboard that records each lead's status, then shipped iterative improvements, including WhatsApp integration and a redesigned navigation, based on real user behavior.",
-      outcome: "Every inquiry can be followed from first contact to booked call, and visitors have a more direct way to reach out."
+      difficulty: "Leads and inquiries needed one place where their status could be tracked.",
+      action: "Built an internal Flask and SQLAlchemy dashboard, populated with sample leads and inquiries, that records each one's status.",
+      outcome: "A working demonstration of following an inquiry from first contact to booked call."
     },
     stack: ["react", "vite", "nodejs", "express", "flask", "sqlalchemy", "cloudflare", "git", "github"]
   },
-
   {
     slug: "jalia-healthcare",
     name: "Jalia Healthcare",
     tagline: "Endometriosis education and personal care companion",
-    link: { url: "https://jalia-health-care.vercel.app/", label: "Live Project" },
+    link: { url: "https://jalia-health-care.vercel.app/app", label: "Live Project" },
     role: "Full-Stack Developer",
     timeline: "2026",
     classification: "Full-Stack / HealthTech / Progressive Web App",
@@ -158,7 +155,6 @@ window.PROJECTS = [
     },
     stack: ["react", "vite", "javascript", "python", "flask", "render", "vercel", "git", "github"]
   },
-
   {
     slug: "inventory-management-system",
     name: "Inventory Management System",
@@ -193,40 +189,6 @@ window.PROJECTS = [
     },
     stack: ["python", "flask", "sqlalchemy", "pytest", "openfoodfacts", "git", "github"]
   },
-
-  {
-    slug: "workout-tracker-api",
-    name: "Workout Tracker API",
-    tagline: "RESTful fitness management back end",
-    link: { url: "https://github.com/caroline568/workout-tracker-api", label: "View Repository" },
-    role: "Full-Stack Developer",
-    timeline: "2026 · Moringa School",
-    classification: "Back-End / REST API / Fitness",
-    extra: { label: "Focus", value: "Back-end and data modeling" },
-    screenshot: "assets/img/screenshots/workout-tracker-api.png",
-    mission: [
-      "A RESTful back end for a workout-tracking app used by personal trainers. Workouts contain many exercises, and each exercise can be reused across workouts with its own sets, reps and duration.",
-      "Built as a Moringa School lab to practice relational data modeling, validation and reliable API responses."
-    ],
-    architecture: [
-      ["API", "Flask REST API for workouts and exercises"],
-      ["Persistence", "SQLAlchemy models"],
-      ["Serialization", "Marshmallow schemas for structured, validated responses"],
-      ["Data model", "Workouts and exercises are many-to-many, with sets, reps and duration held per workout-exercise"]
-    ],
-    challenges: [
-      { title: "Many-to-many with attributes", body: "Sets, reps and duration belong to the link between a workout and an exercise, not to either one alone." },
-      { title: "Validating at two levels", body: "Model and schema validation reject bad data before it reaches the database." },
-      { title: "Consistent responses", body: "Marshmallow serialization keeps every response structured the same way." }
-    ],
-    victory: {
-      difficulty: "Reusable exercises appear in many workouts, each time with different numbers.",
-      action: "Modeled the link between workout and exercise as its own record carrying sets, reps and duration, and used Marshmallow to serialize and validate it.",
-      outcome: "Trainers' workouts come back as consistent, validated JSON, and invalid input is stopped early."
-    },
-    stack: ["python", "flask", "sqlalchemy", "marshmallow", "git", "github"]
-  },
-
   {
     slug: "mood-tracker",
     name: "Mood Tracker",
@@ -258,5 +220,37 @@ window.PROJECTS = [
       outcome: "Private, user-owned tracking with secure account-based data management on a clean React and Flask architecture."
     },
     stack: ["react", "javascript", "python", "flask", "jwt", "git", "github"]
+  },
+  {
+    slug: "workout-tracker-api",
+    name: "Workout Tracker API",
+    tagline: "RESTful fitness management back end",
+    link: { url: "https://github.com/caroline568/workout-tracker-api", label: "View Repository" },
+    role: "Full-Stack Developer",
+    timeline: "2026 · Moringa School",
+    classification: "Back-End / REST API / Fitness",
+    extra: { label: "Focus", value: "Back-end and data modeling" },
+    screenshot: "assets/img/screenshots/workout-tracker-api.png",
+    mission: [
+      "A RESTful back end for a workout-tracking app used by personal trainers. Workouts contain many exercises, and each exercise can be reused across workouts with its own sets, reps and duration.",
+      "Built as a Moringa School lab to practice relational data modeling, validation and reliable API responses."
+    ],
+    architecture: [
+      ["API", "Flask REST API for workouts and exercises"],
+      ["Persistence", "SQLAlchemy models"],
+      ["Serialization", "Marshmallow schemas for structured, validated responses"],
+      ["Data model", "Workouts and exercises are many-to-many, with sets, reps and duration held per workout-exercise"]
+    ],
+    challenges: [
+      { title: "Many-to-many with attributes", body: "Sets, reps and duration belong to the link between a workout and an exercise, not to either one alone." },
+      { title: "Validating at two levels", body: "Model and schema validation reject bad data before it reaches the database." },
+      { title: "Consistent responses", body: "Marshmallow serialization keeps every response structured the same way." }
+    ],
+    victory: {
+      difficulty: "Reusable exercises appear in many workouts, each time with different numbers.",
+      action: "Modeled the link between workout and exercise as its own record carrying sets, reps and duration, and used Marshmallow to serialize and validate it.",
+      outcome: "Trainers' workouts come back as consistent, validated JSON, and invalid input is stopped early."
+    },
+    stack: ["python", "flask", "sqlalchemy", "marshmallow", "git", "github"]
   }
 ];
